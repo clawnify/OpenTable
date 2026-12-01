@@ -4,6 +4,8 @@
 
 [![Deploy with Clawnify](https://app.clawnify.com/deploy-button.svg)](https://app.clawnify.com/deploy?repo=clawnify/OpenTable)
 
+Part of the [Clawnify v1 library](https://www.clawnify.com/v1/online-database?utm_source=github&utm_medium=readme&utm_campaign=OpenTable): working internal apps you add to your workspace and adapt to your business.
+
 A flexible, multi-table data UI for building SaaS dashboards, CRM tools, and spreadsheet-like apps. Zero cloud dependencies — runs locally with SQLite.
 
 The app is open source. Deploy it to Clawnify to use it from ChatGPT, Claude, or other MCP-compatible AI chats through the Clawnify connector.
