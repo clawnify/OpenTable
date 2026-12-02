@@ -1,0 +1,38 @@
+{
+  "shots": [
+    {
+      "name": "projects",
+      "caption": "Each table on its own tab: projects with their owner and a number column for the budget.",
+      "steps": [
+        { "click": { "selector": "[aria-label=\"Table: Projects\"]" }, "seconds": 2 }
+      ]
+    },
+    {
+      "name": "edit-cell",
+      "caption": "Click any cell to change it in place.",
+      "steps": [
+        { "click": { "text": "Maple House", "selector": "span" }, "seconds": 1 }
+      ]
+    },
+    {
+      "name": "new-table",
+      "caption": "Add a table of your own from the tab bar by giving it a name.",
+      "steps": [
+        { "click": { "selector": "[aria-label=\"Create new table\"]" }, "seconds": 1 }
+      ]
+    },
+    {
+      "name": "add-row-video",
+      "caption": "Add a row: fill in each column and save it to the table.",
+      "alt": "A recording of the Clients table: the cursor clicks Add Row, types Priya Shah, Cedar & Co and Onboarding into the new row, clicks Save, and the row appears at the top of the table, which now has 4 rows.",
+      "video": true,
+      "steps": [
+        { "click": { "selector": "[aria-label=\"Add new row\"]" }, "seconds": 1 },
+        { "type": { "into": { "selector": "[aria-label=\"New Name\"]" }, "text": "Priya Shah", "frames": 6 }, "seconds": 0.8 },
+        { "type": { "into": { "selector": "[aria-label=\"New Company\"]" }, "text": "Cedar & Co", "frames": 6 }, "seconds": 0.8 },
+        { "type": { "into": { "selector": "[aria-label=\"New Status\"]" }, "text": "Onboarding", "frames": 6 }, "seconds": 0.8 },
+        { "click": { "selector": "[aria-label=\"Save new row\"]" }, "seconds": 3.5 }
+      ]
+    }
+  ]
+}
